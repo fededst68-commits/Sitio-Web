@@ -11,6 +11,7 @@ Lo usa el asistente que produce la serie. El manual con las reglas de la serie n
 | `asr.py` | Transcribe una toma con tiempos por palabra, para controlar que diga el guion completo y una sola vez. |
 | `env.py` | Mide tramos de voz y pausas, para decidir cortes. |
 | `contact.py` | Hoja de control con cuadros del video. |
+| `control.py` | Control obligatorio de un corte antes de mostrarlo o publicarlo: cambios de escena y cuadros oscuros contra los cortes previstos, hojas de cuatro cuadros por segundo y cuadros a cada lado de cada corte. |
 | `hoja_casting.py` | Hoja numerada de opciones, para elegir por número. |
 | `puente.sh` | Trae archivos a la sesión por la rama `puente-instagram`. |
 | `setup.sh` | Deja lista una sesión nueva. |
@@ -54,5 +55,19 @@ Las rutas relativas se resuelven contra la carpeta del kit. Los tiempos se escri
 - Textos de la gráfica: `serie`, `tag_prod`, `endcard_title`, `endcard_sub`, `whatsapp`, `web`. Logo: `logo`.
 
 `reels/01_fibrosa-EI/cfg.json` es un ejemplo completo. `cfg_v6.json`, en la misma carpeta, combina una caminata en la calle, un zoom repentino y un primer plano.
+
+### Video sin voz (texto en pantalla y música)
+
+Si el `cfg.json` no trae `audio`, el reel no tiene voz y los tiempos se escriben como `["t", segundos]`, en el reloj del reel. `reels/03_plisamos-tu-tripa/cfg.json` es el ejemplo: clips filmados con el teléfono, cortados al pulso de la música.
+
+- `fps`: 24 por defecto (tomas generadas). Con clips de teléfono va 30, para no perder cuadros.
+- Toma: `{"take": "P27", "in": 3.7, "at": ["t", 4.6667]}`. `in` es el segundo de la toma donde empieza. Los clips se recortan solos a 9:16; `zoom`, `zoom_x` y `zoom_y` (0 a 1) eligen qué parte se ve. Un clip apaisado sirve si se elige la franja con `zoom_x`.
+- Portada: primer elemento, `{"cover": {"take": "P17", "in": 4.2, "title": ["PLISAMOS", "TU TRIPA"], "sub": "…"}, "at": ["t", 0]}`. Dura un pulso y va sin logo ni subtítulos encima. Para la miniatura de Instagram se usa un cuadro de ese tramo.
+- `captions`: `{"take": "t", "t0": 0.8, "t1": 3.27, "parts": […]}`.
+- `serie_span`: entre qué segundos se ve la etiqueta de la serie.
+- `music`: `offset` elige desde qué segundo de la pista (para rotar tramos y que los cortes caigan en el pulso) y `fade_out` cuánto dura el apagado final. La música va a −17,5 LUFS.
+- `maxrate`: tope de datos del video (`7M` por defecto; `10M` para clips reales con mucho detalle).
+
+Con clips reales de la planta: antes de mostrar un corte, mirar cada toma al 100 % para confirmar que no se lea ninguna marca ni modelo de máquina y que no se le vea la cara a nadie.
 
 No correr dos armados del mismo reel a la vez: escriben los mismos archivos y el resultado sale roto.

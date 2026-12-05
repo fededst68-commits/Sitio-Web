@@ -1,0 +1,211 @@
+{
+ "out": "reel03_plisamos-tu-tripa.mp4",
+ "fps": 30,
+ "maxrate": "10M",
+ "logo": "marca/logo-destefano.png",
+ "serie": "SERVICIO DE CORRUGADO",
+ "serie_span": [
+  0.667,
+  3.333
+ ],
+ "endcard_title": "PLISAMOS TU TRIPA FIBROSA",
+ "endcard_sub": "En tubos, con E.I., lista para la embutidora.",
+ "takes": {
+  "P17": "trabajo/reel03/IMG_9517.MOV",
+  "P20": "trabajo/reel03/IMG_9520.MOV",
+  "P21": "trabajo/reel03/IMG_9521.MOV",
+  "P23": "trabajo/reel03/IMG_9523.MOV",
+  "P26": "trabajo/reel03/IMG_9526.MOV",
+  "P27": "trabajo/reel03/IMG_9527.MOV",
+  "P31": "trabajo/reel03/IMG_9531.MOV",
+  "P35": "trabajo/reel03/IMG_9535.MOV",
+  "P36": "trabajo/reel03/IMG_9536.MOV"
+ },
+ "video": [
+  {
+   "cover": {
+    "take": "P17",
+    "in": 4.2,
+    "title": [
+     "PLISAMOS",
+     "TU TRIPA"
+    ],
+    "sub": "Servicio de corrugado · Tripa fibrosa"
+   },
+   "at": [
+    "t",
+    0
+   ]
+  },
+  {
+   "take": "P23",
+   "in": 5.0,
+   "at": [
+    "t",
+    0.6667
+   ]
+  },
+  {
+   "take": "P17",
+   "in": 3.4,
+   "at": [
+    "t",
+    2.0
+   ]
+  },
+  {
+   "take": "P20",
+   "in": 2.0,
+   "zoom_x": 0.25,
+   "at": [
+    "t",
+    3.3333
+   ]
+  },
+  {
+   "take": "P27",
+   "in": 3.7,
+   "at": [
+    "t",
+    4.6667
+   ]
+  },
+  {
+   "take": "P21",
+   "in": 6.3,
+   "at": [
+    "t",
+    6.0
+   ]
+  },
+  {
+   "take": "P26",
+   "in": 3.4,
+   "at": [
+    "t",
+    8.6667
+   ]
+  },
+  {
+   "take": "P31",
+   "in": 10.45,
+   "at": [
+    "t",
+    10.0
+   ]
+  },
+  {
+   "take": "P35",
+   "in": 0.7,
+   "at": [
+    "t",
+    11.3333
+   ]
+  },
+  {
+   "take": "P35",
+   "in": 11.7,
+   "at": [
+    "t",
+    12.6667
+   ]
+  },
+  {
+   "take": "P36",
+   "in": 6.45,
+   "zoom": 1.15,
+   "zoom_y": 1.0,
+   "at": [
+    "t",
+    13.3333
+   ]
+  }
+ ],
+ "captions": [
+  {
+   "take": "t",
+   "t0": 0.8,
+   "t1": 3.27,
+   "parts": [
+    [
+     "¿Ya comprás",
+     0
+    ],
+    [
+     "tripa fibrosa?",
+     1
+    ]
+   ]
+  },
+  {
+   "take": "t",
+   "t0": 3.47,
+   "t1": 5.93,
+   "parts": [
+    [
+     "La plisamos",
+     0
+    ],
+    [
+     "en tubos",
+     1
+    ]
+   ]
+  },
+  {
+   "take": "t",
+   "t0": 6.13,
+   "t1": 8.6,
+   "parts": [
+    [
+     "En nuestra planta de",
+     0
+    ],
+    [
+     "La Plata",
+     1
+    ]
+   ]
+  },
+  {
+   "take": "t",
+   "t0": 8.8,
+   "t1": 11.27,
+   "parts": [
+    [
+     "Con tratamiento E.I.:",
+     0
+    ],
+    [
+     "sin remojo",
+     1
+    ]
+   ]
+  },
+  {
+   "take": "t",
+   "t0": 11.47,
+   "t1": 14.6,
+   "parts": [
+    [
+     "Vuelve en cajas,",
+     0
+    ],
+    [
+     "lista para la embutidora",
+     1
+    ]
+   ]
+  }
+ ],
+ "endcard_at": [
+  "t",
+  14.6667
+ ],
+ "endcard_seconds": 3.3333,
+ "music": {
+  "file": "musica/cortina.mp3",
+  "offset": 2.0,
+  "fade_out": 1.0
+ }
+}
