@@ -333,3 +333,5 @@ form{display:grid;gap:14px;background:var(--papel);padding:clamp(18px,2.5vw,28px
   .aside{position:static}
 }
 .medidas td.txt,.medidas th.txt{text-align:left}
+/* 07/12/2026: las tablas anchas se desplazan dentro de su caja en pantallas chicas (antes ensanchaban la página) */
+.page-main,.page-main>section{min-width:0}
