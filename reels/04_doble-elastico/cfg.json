@@ -1,0 +1,33 @@
+{
+ "out": "reel04_doble-elastico.mp4",
+ "fps": 30,
+ "maxrate": "10M",
+ "logo": "marca/logo-destefano.png",
+ "serie": "REDES E-NETS",
+ "serie_span": [0.667, 3.333],
+ "endcard_title": "REDES E-NETS · DOBLE ELÁSTICO",
+ "endcard_sub": "Tejidas en nuestra planta de La Plata.",
+ "takes": {
+  "L": "trabajo/reel04/IMG_5088.mov",
+  "H": "trabajo/reel04/IMG_5090.mov",
+  "G": "trabajo/reel04/G2.mp4"
+ },
+ "video": [
+  {"cover": {"take": "L", "in": 10.0, "title": ["DOBLE", "ELÁSTICO"], "sub": "Redes E-Nets · Para bondiola y bresaola"}, "at": ["t", 0]},
+  {"take": "L", "in": 0.3, "at": ["t", 0.6667]},
+  {"take": "L", "in": 8.2, "at": ["t", 3.3333]},
+  {"take": "H", "in": 2.0, "at": ["t", 6.0]},
+  {"take": "G", "in": 0.5, "at": ["t", 9.3333]},
+  {"take": "L", "in": 5.2, "at": ["t", 12.0]}
+ ],
+ "captions": [
+  {"take": "t", "t0": 0.8, "t1": 3.27, "parts": [["¿Pieza pesada o", 0], ["curado largo?", 1]]},
+  {"take": "t", "t0": 3.47, "t1": 5.93, "parts": [["Red con", 0], ["doble elástico", 1]]},
+  {"take": "t", "t0": 6.13, "t1": 9.27, "parts": [["Dos hilos transversales juntos,", 1], ["en lugar de uno", 0]]},
+  {"take": "t", "t0": 9.47, "t1": 11.93, "parts": [["Más sujeción para", 0], ["bondiola y bresaola", 1]]},
+  {"take": "t", "t0": 12.13, "t1": 14.6, "parts": [["Elástica, 20 cuadros,", 0], ["rollos de 50 m", 1]]}
+ ],
+ "endcard_at": ["t", 14.6667],
+ "endcard_seconds": 3.3333,
+ "music": {"file": "musica/cortina.mp3", "offset": 4.0, "fade_out": 1.0}
+}
