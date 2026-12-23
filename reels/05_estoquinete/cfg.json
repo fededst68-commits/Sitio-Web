@@ -1,0 +1,33 @@
+{
+ "out": "reel05_estoquinete.mp4",
+ "fps": 30,
+ "maxrate": "10M",
+ "logo": "marca/logo-destefano.png",
+ "serie": "ESTOQUINETE",
+ "serie_span": [2.4, 6.0],
+ "endcard_title": "ESTOQUINETE · TEJIDO TUBULAR",
+ "endcard_sub": "20 cm de ancho o a pedido. Tejido en nuestra planta de La Plata.",
+ "takes": {
+  "T": "trabajo/reel05/T.mp4",
+  "J": "trabajo/reel05/G1.mp4",
+  "C": "trabajo/reel05/G2.mp4",
+  "L": "trabajo/reel05/G3.mp4"
+ },
+ "video": [
+  {"take": "T", "in": 10.5, "at": ["t", 0.0]},
+  {"take": "J", "in": 0.1, "at": ["t", 2.4]},
+  {"take": "C", "in": 0.1, "at": ["t", 4.2]},
+  {"take": "L", "in": 0.1, "at": ["t", 6.0]},
+  {"take": "T", "in": 0.6, "at": ["t", 7.8]},
+  {"take": "T", "in": 13.0, "at": ["t", 10.2]}
+ ],
+ "captions": [
+  {"take": "t", "t0": 0.0, "t1": 2.3, "parts": [["Estoquinete para", 0], ["jamón crudo, cordero y lechón", 1]]},
+  {"take": "t", "t0": 2.5, "t1": 7.7, "parts": [["Tejido tubular que", 0], ["envuelve y protege", 1]]},
+  {"take": "t", "t0": 7.9, "t1": 10.1, "parts": [["Lo tejemos en nuestra", 0], ["planta de La Plata", 1]]},
+  {"take": "t", "t0": 10.3, "t1": 11.9, "parts": [["20 cm de ancho,", 1], ["o a pedido", 0]]}
+ ],
+ "endcard_at": ["t", 12.0],
+ "endcard_seconds": 1.8,
+ "music": {"file": "musica/cortina-b2.mp3", "offset": 4.25, "fade_out": 0.8}
+}
